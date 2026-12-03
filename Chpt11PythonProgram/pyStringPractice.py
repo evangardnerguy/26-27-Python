@@ -48,12 +48,16 @@ print("\n----Indexing----")
 #last = name[len(name) - 1]
 #print("First letter:" + first + " Second letter: " + second + " Last letter: " + last)
 
-word = "Cracker"
-middle = word[len(word) // 2]
-print(middle)
+#word = "Cracker"
+#middle = word[len(word) // 2]
+#print(middle)
 
-destination = "Eiffel Tower"
-print(destination(0) + " " + destination(7))
+#destination = "Eiffel Tower"
+#print(destination(0) + " " + destination())
 
-name2 = "Tesla pee"
-print(name2[len(name2) - 1])
+#name2 = "Tesla pee"
+#print(name2[len(name2) - 1])
+
+print(chr(127930))
+print(ord("👀"))
+print(chr(9733))
